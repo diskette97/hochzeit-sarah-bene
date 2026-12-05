@@ -4,3 +4,6 @@ node_modules
 .env*
 *.tsbuildinfo
 Dockerfile
+
+# Graphify (erzeugt)
+graphify-out

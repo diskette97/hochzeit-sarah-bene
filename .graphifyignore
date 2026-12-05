@@ -1,0 +1,9 @@
+# Graphify: nur echter Code, kein Rauschen
+graphify-out/
+node_modules/
+.next/
+package.json
+package-lock.json
+tsconfig*.json
+.github/
+*.min.js
